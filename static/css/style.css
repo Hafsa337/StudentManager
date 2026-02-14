@@ -1,0 +1,64 @@
+body{
+    background-image: url(./images/Screenshot\ 2026-02-14\ 191006.png);
+    /* background-position: center; */
+}
+button{
+    background-color: aquamarine;
+    color: darkblue;
+    border: 5px solid rgb(2, 2, 76);
+    text-align: center;
+    width: 30vw;
+    /* height: 30vh; */
+    margin-top: 120px;
+    /* margin-left: 130px; */
+
+}
+h1{
+    color: darkblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+a{
+    text-decoration:  none;
+    color: blue;
+    /* width: 30px; */
+}
+input{
+    border: 2px solid darkblue;
+    background-color: rgb(164, 228, 207);
+    margin-top: 50px;
+}
+th{
+    background-color: aquamarine;
+    color: darkblue;
+    border: 2px solid darkblue;
+}
+td{
+    background-color: rgb(161, 238, 212);
+    color: blue;
+    border: 2px solid darkblue;
+}
+div{
+    display: flex;
+    justify-content: center;
+}
+.table{
+    margin-top: 50px;
+}
+
+label{
+   margin-left: 50px;
+}
+
+    form{
+    border: 5px solid rgb(2, 1, 63);
+    border-radius: 50px, 50px;
+    width: 50vh;
+    height: 70vh;
+    margin-left: 35vw;
+}
+.submit, .update{
+    width: 100px;
+    margin-top: 30px;
+    margin-left: 130px;
+}

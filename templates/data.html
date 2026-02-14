@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data</title>
+    <link rel= "stylesheet" href= "{{url_for('static', filename= 'css/style.css')}}">
+</head>
+<body>
+   <div class="table">
+   <table border="1">
+     <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Father Name</th>
+        <th>Roll No</th>
+        <th>Department</th>
+        <th>CGPA</th>
+        <th>Update Options</th>
+
+     </tr>
+     {%for student in data%}
+     <tr>
+        <td>{{student[0]}}</td>
+        <td>{{student[1]}}</td>
+        <td>{{student[2]}}</td>
+        <td>{{student[3]}}</td>
+        <td>{{student[4]}}</td>
+        <td>{{student[5]}}</td>
+        <td>
+    <a href="{{ url_for('edit', id=student[0]) }}">Edit</a>
+    <a href="{{ url_for('remove', id=student[0]) }}" onclick="return confirm('Are you sure?')">Delete</a>
+</td>
+
+     </tr>
+     {% endfor %}
+   </table>
+</div> 
+   <div><button><a href="/">Go Back</a></button></div>
+</body>
+</html>
